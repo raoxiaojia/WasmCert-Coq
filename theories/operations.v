@@ -205,8 +205,8 @@ Definition bitzero (t : number_type) : value_num :=
   end.
 
 (** std-doc:
-Each value type has an associated default value; it is the respective value 0 for number types and
- null for reference types.
+Each value type has an associated default value; it is the respective value 0 for number types,
+ 0 for vector types, and null for reference types.
 
 Note that this verison is pre-defined as an option for forward extensions (GC) that introduce non-defaultable types.
 

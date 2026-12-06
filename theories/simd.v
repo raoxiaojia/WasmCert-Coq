@@ -21,7 +21,7 @@ Module SIMD <: SIMD_Type.
 
   Definition v128 := bytes.
 
-  Definition v128_default : v128 := nil.
+  Definition v128_default : v128 := bytes_replicate 16 Integers.Byte.zero.
 
 Definition encode_v128 bs :=
   let coq_bytes :=
